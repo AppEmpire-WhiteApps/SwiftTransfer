@@ -78,79 +78,79 @@
         }
       }
     },
-    "SwiftTransfer sends your messages, relevant chat history, and optional technical context to LLMApps to provide AI replies. By tapping Continue, you consent to sharing this data with LLMApps." : {
+    "SwiftTransfer sends your messages, relevant chat history, and optional technical context to an external AI service to generate replies. By tapping Continue, you consent to sharing this data with that service." : {
       "extractionState" : "manual",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer odesílá vaše zprávy, relevantní historii chatu a volitelný technický kontext službě LLMApps, aby vám poskytoval odpovědi AI. Klepnutím na Pokračovat souhlasíte se sdílením těchto dat se službou LLMApps."
+            "value" : "SwiftTransfer odesílá vaše zprávy, relevantní historii chatu a volitelný technický kontext externí službě AI, která vytváří odpovědi. Klepnutím na Pokračovat souhlasíte se sdílením těchto dat s touto službou."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer sendet Ihre Nachrichten, den relevanten Chatverlauf und optionalen technischen Kontext an LLMApps, um KI-Antworten bereitzustellen. Durch Tippen auf „Fortfahren“ stimmen Sie der Weitergabe dieser Daten an LLMApps zu."
+            "value" : "SwiftTransfer sendet Ihre Nachrichten, den relevanten Chatverlauf und optionalen technischen Kontext an einen externen KI-Dienst, der Antworten generiert. Durch Tippen auf „Fortfahren“ stimmen Sie der Weitergabe dieser Daten an diesen Dienst zu."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer sends your messages, relevant chat history, and optional technical context to LLMApps to provide AI replies. By tapping Continue, you consent to sharing this data with LLMApps."
+            "value" : "SwiftTransfer sends your messages, relevant chat history, and optional technical context to an external AI service to generate replies. By tapping Continue, you consent to sharing this data with that service."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer envía tus mensajes, el historial de chat relevante y el contexto técnico opcional a LLMApps para proporcionar respuestas de IA. Al tocar Continuar, aceptas compartir estos datos con LLMApps."
+            "value" : "SwiftTransfer envía tus mensajes, el historial de chat pertinente y el contexto técnico opcional a un servicio externo de IA para generar respuestas. Al tocar Continuar, aceptas compartir estos datos con ese servicio."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer envoie vos messages, l’historique de discussion pertinent et le contexte technique facultatif à LLMApps pour fournir des réponses générées par l’IA. En touchant Continuer, vous consentez au partage de ces données avec LLMApps."
+            "value" : "SwiftTransfer envoie vos messages, l’historique de discussion pertinent et le contexte technique facultatif à un service d’IA externe pour générer des réponses. En touchant Continuer, vous consentez au partage de ces données avec ce service."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer invia i tuoi messaggi, la cronologia pertinente della chat e il contesto tecnico facoltativo a LLMApps per fornire risposte basate sull’IA. Toccando Continua, acconsenti alla condivisione di questi dati con LLMApps."
+            "value" : "SwiftTransfer invia i tuoi messaggi, la cronologia pertinente della chat e il contesto tecnico facoltativo a un servizio di IA esterno per generare risposte. Toccando Continua, acconsenti alla condivisione di questi dati con tale servizio."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer는 AI 답변을 제공하기 위해 메시지, 관련 채팅 기록 및 선택적 기술 컨텍스트를 LLMApps에 전송합니다. 계속을 탭하면 이 데이터를 LLMApps와 공유하는 데 동의하게 됩니다."
+            "value" : "SwiftTransfer는 답변을 생성하기 위해 메시지, 관련 채팅 기록 및 선택적 기술 정보를 외부 AI 서비스에 전송합니다. ‘계속’을 탭하면 이 데이터를 해당 서비스와 공유하는 데 동의하게 됩니다."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer wysyła Twoje wiadomości, odpowiednią historię czatu i opcjonalny kontekst techniczny do LLMApps, aby udzielać odpowiedzi AI. Stukając Dalej, wyrażasz zgodę na udostępnianie tych danych LLMApps."
+            "value" : "SwiftTransfer wysyła Twoje wiadomości, istotną historię czatu i opcjonalny kontekst techniczny do zewnętrznej usługi AI, aby wygenerować odpowiedzi. Stukając Dalej, wyrażasz zgodę na udostępnianie tych danych tej usłudze."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O SwiftTransfer envia suas mensagens, o histórico relevante da conversa e o contexto técnico opcional à LLMApps para fornecer respostas de IA. Ao tocar em Continuar, você concorda em compartilhar esses dados com a LLMApps."
+            "value" : "O SwiftTransfer envia suas mensagens, o histórico relevante da conversa e o contexto técnico opcional a um serviço externo de IA para gerar respostas. Ao tocar em Continuar, você concorda em compartilhar esses dados com esse serviço."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer отправляет ваши сообщения, соответствующую историю чата и необязательный технический контекст в LLMApps для предоставления ответов ИИ. Нажимая «Продолжить», вы соглашаетесь на передачу этих данных в LLMApps."
+            "value" : "SwiftTransfer передаёт ваши сообщения, относящуюся к запросу историю чата и необязательный технический контекст внешнему ИИ-сервису, чтобы сформировать ответ. Нажимая «Продолжить», вы соглашаетесь на передачу этих данных этому сервису."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer, yapay zekâ yanıtları sunmak için mesajlarınızı, ilgili sohbet geçmişini ve isteğe bağlı teknik bağlamı LLMApps’e gönderir. Devam’a dokunarak bu verilerin LLMApps ile paylaşılmasına onay verirsiniz."
+            "value" : "SwiftTransfer, yanıt oluşturmak için mesajlarınızı, ilgili sohbet geçmişini ve isteğe bağlı teknik bağlamı harici bir yapay zekâ hizmetine gönderir. Devam’a dokunarak bu verilerin söz konusu hizmetle paylaşılmasına onay verirsiniz."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SwiftTransfer надсилає ваші повідомлення, відповідну історію чату та необов’язковий технічний контекст до LLMApps для надання відповідей ШІ. Натискаючи «Продовжити», ви погоджуєтеся на передавання цих даних до LLMApps."
+            "value" : "SwiftTransfer надсилає ваші повідомлення, пов’язану із запитом історію чату та необов’язковий технічний контекст зовнішньому сервісу ШІ, щоб згенерувати відповіді. Натискаючи «Продовжити», ви погоджуєтеся на передавання цих даних цьому сервісу."
           }
         }
       }

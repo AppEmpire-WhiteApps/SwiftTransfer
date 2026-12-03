@@ -113,7 +113,7 @@ struct AssistantChatScreen: View {
             }
         } message: {
             Text(
-                "SwiftTransfer sends your messages, relevant chat history, and optional technical context to LLMApps to provide AI replies. By tapping Continue, you consent to sharing this data with LLMApps.",
+                "SwiftTransfer sends your messages, relevant chat history, and optional technical context to an external AI service to generate replies. By tapping Continue, you consent to sharing this data with that service.",
                 tableName: "AssistantConsent"
             )
         }
